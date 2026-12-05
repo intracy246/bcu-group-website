@@ -16,9 +16,12 @@ async function login(page: Page) {
 test("Our Team immediately precedes Contact Us on desktop and mobile", async ({ page }) => {
   await page.goto("/team");
   const nav = page.getByRole("navigation", { name: "Primary navigation" });
-  await expect(nav.getByRole("link")).toHaveText(["Home", "About", "Our Companies", "Projects", "Impact", "News", "Careers", "Our Team", "Contact Us"]);
+  await expect(nav.getByRole("link")).toHaveText(["Home", "About", "Our Companies", "SmartCycle360 Projects", "RFC Projects", "Impact", "News", "Careers", "Our Team", "Contact Us"]);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.getByRole("button", { name: "Open navigation menu" }).click();
+  await nav.getByRole("button", { name: "Projects" }).click();
+  await expect(nav.getByRole("link", { name: "SmartCycle360 Projects", exact: true })).toHaveAttribute("href", "https://www.smartcycle360.com/products");
+  await expect(nav.getByRole("link", { name: "RFC Projects", exact: true })).toHaveAttribute("href", "https://rfc-web-zeta.vercel.app/products");
   await expect(nav.getByRole("link", { name: "Our Team", exact: true })).toBeVisible();
   await nav.getByRole("link", { name: "Our Team", exact: true }).click();
   await expect(page).toHaveURL(/\/team$/);
