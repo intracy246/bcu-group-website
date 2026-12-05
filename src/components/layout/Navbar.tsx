@@ -17,7 +17,6 @@ const navigation = [
 
 export default function Navbar({ settings }: { settings: PublicSiteSettings }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [projectsOpen, setProjectsOpen] = useState(false);
   const [theme, setTheme] = useState<"dark" | "light">("dark");
 
   useEffect(() => {
@@ -66,32 +65,14 @@ export default function Navbar({ settings }: { settings: PublicSiteSettings }) {
           aria-label="Primary navigation"
         >
           {(settings.header.navigation.length ? settings.header.navigation : navigation).filter((item) => item.visible !== false && item.href !== "/team").map((item) => (
-            item.href === "/projects" || item.label.trim().toLowerCase() === "projects" ? (
-              <div className={`nav-dropdown ${projectsOpen ? "nav-dropdown--open" : ""}`} key={item.href}>
-                <button
-                  type="button"
-                  className="nav-link nav-dropdown-trigger"
-                  aria-expanded={projectsOpen}
-                  aria-haspopup="true"
-                  onClick={() => setProjectsOpen((open) => !open)}
-                >
-                  Projects <span aria-hidden="true">⌄</span>
-                </button>
-                <div className="nav-dropdown-menu" aria-label="Project portfolios">
-                  <a href="https://www.smartcycle360.com/products" onClick={() => { setMenuOpen(false); setProjectsOpen(false); }}>SmartCycle360 Projects</a>
-                  <a href="https://rfc-web-zeta.vercel.app/products" onClick={() => { setMenuOpen(false); setProjectsOpen(false); }}>RFC Projects</a>
-                </div>
-              </div>
-            ) : (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="nav-link"
-                onClick={() => setMenuOpen(false)}
-              >
-                {item.label}
-              </Link>
-            )
+            <Link
+              key={item.href}
+              href={item.href}
+              className="nav-link"
+              onClick={() => setMenuOpen(false)}
+            >
+              {item.label}
+            </Link>
           ))}
 
           <Link href="/team" className="nav-link" onClick={() => setMenuOpen(false)}>Our Team</Link>
