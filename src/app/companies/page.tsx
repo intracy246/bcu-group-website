@@ -50,7 +50,7 @@ export default async function CompaniesPage() {
         <div className="section-container companies-page-hero__content">
           <p className="section-kicker">Our Companies</p>
           <h1>Independent companies.<span>One shared vision.</span></h1>
-          <p>BCU Group establishes and develops specialised companies capable of solving major African challenges through disciplined execution, technology, investment and long-term thinking.</p>
+          <p>BCU presents a portfolio of business initiatives and ventures working across sectors identified in its Memorandum of Association, including food systems, technology, agriculture and infrastructure.</p>
         </div>
       </section>
 
@@ -61,14 +61,14 @@ export default async function CompaniesPage() {
               <p className="section-kicker">BCU Portfolio</p>
               <h2>Built to lead<br /><span>different industries.</span></h2>
             </div>
-            <p>Each BCU subsidiary operates with its own market focus, brand, products and strategy while benefiting from group governance, shared capabilities and long-term investment.</p>
+            <p>The businesses and ventures presented here have their own market focus, products and operating activities. Their appearance in this portfolio describes BCU’s business ecosystem; it does not, by itself, establish a parent-subsidiary, shareholding or 100% ownership relationship.</p>
           </div>
 
           <div className="companies-directory__grid">
             {companies.map((company, index) => (
               <article key={company.id} className={`company-directory-card company-directory-card--${company.theme}`}>
                 <div className="company-directory-card__glow" />
-                <div className="company-directory-card__header"><span>{String(index + 1).padStart(2, "0")}</span><p>A BCU Group Company</p></div>
+                <div className="company-directory-card__header"><span>{String(index + 1).padStart(2, "0")}</span><p>BCU Portfolio</p></div>
                 <div className="company-directory-card__logo">
                   <CompanyDirectoryLogo src={company.logo} alt={company.name} />
                 </div>
@@ -100,12 +100,12 @@ export default async function CompaniesPage() {
 
       <section className="companies-model section">
         <div className="section-container companies-model__grid">
-          <div className="section-heading"><p className="section-kicker">How We Operate</p><h2>Group strength.<br /><span>Company independence.</span></h2></div>
+          <div className="section-heading"><p className="section-kicker">How We Operate</p><h2>A coordinated portfolio.<br /><span>Distinct operations.</span></h2></div>
           <div className="companies-model__list">
-            <article><span>01</span><div><h3>Strategic Direction</h3><p>BCU Group provides long-term vision, corporate strategy and investment direction.</p></div></article>
-            <article><span>02</span><div><h3>Independent Operations</h3><p>Each subsidiary develops its own products, teams, customers and operating model.</p></div></article>
-            <article><span>03</span><div><h3>Shared Capabilities</h3><p>Companies can benefit from shared technology, governance, finance, legal support and partnerships.</p></div></article>
-            <article><span>04</span><div><h3>Scalable Growth</h3><p>The structure allows BCU to add new subsidiaries and projects without rebuilding the corporate ecosystem.</p></div></article>
+            <article><span>01</span><div><h3>Strategic Direction</h3><p>BCU provides direction for initiatives that it undertakes or coordinates, within its constitutional objects.</p></div></article>
+            <article><span>02</span><div><h3>Independent Operations</h3><p>Each separately operated venture develops its own products, teams, customers and operating model.</p></div></article>
+            <article><span>03</span><div><h3>Shared Capabilities</h3><p>Where appropriate and properly documented, participating ventures may collaborate through shared capabilities and partnerships.</p></div></article>
+            <article><span>04</span><div><h3>Scalable Growth</h3><p>BCU may develop additional programmes, projects and ventures consistent with its objects and applicable law.</p></div></article>
           </div>
         </div>
       </section>
@@ -115,7 +115,7 @@ export default async function CompaniesPage() {
         <div className="section-container companies-expansion__content">
           <p className="section-kicker">Future Growth</p>
           <h2>Designed to expand<span>beyond two companies.</span></h2>
-          <p>The BCU corporate structure is prepared to support future subsidiaries across finance, energy, health, mobility, real estate and other strategic sectors.</p>
+          <p>BCU’s Memorandum sets out a broad range of objects. Future activities will be undertaken directly, through projects or through separately established entities, subject to the applicable legal and regulatory requirements.</p>
           <Link href="/contact" className="button button--gold">Partner With BCU<span aria-hidden="true">↗</span></Link>
         </div>
       </section>
