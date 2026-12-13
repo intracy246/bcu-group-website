@@ -31,14 +31,12 @@ export default async function NewsPage() {
           </p>
 
           <h1>
-            Ideas, progress and
-            <span>group developments.</span>
+            Updates, projects and
+            <span>organisational information.</span>
           </h1>
 
           <p>
-            Follow the latest announcements, project updates,
-            partnerships and strategic developments across BCU
-            Group, Ready Food Company and SmartCycle Technologies.
+            Read published updates and project information from BCU and the businesses featured in its portfolio. Publication dates identify when each item was posted.
           </p>
         </div>
       </section>
