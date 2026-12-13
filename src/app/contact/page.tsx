@@ -23,7 +23,7 @@ export default function ContactPage() {
             </div>
 
             <div>
-              <span>RFC telephone</span>
+              <span>Ready Food Company telephone</span>
               <a href="tel:+255749308289">+255 749 308 289</a>
             </div>
 
