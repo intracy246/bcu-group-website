@@ -7,16 +7,20 @@ const DEFAULT_SITE_URL = "https://www.bcugroup.co.tz";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = (process.env.NEXT_PUBLIC_SITE_URL ?? DEFAULT_SITE_URL).replace(/\/$/, "");
-  const tomorrow = new Date();
-  tomorrow.setUTCHours(24, 0, 0, 0);
+  const endOfTodayUtc = new Date();
+  endOfTodayUtc.setUTCHours(24, 0, 0, 0);
 
   const [news, projects, companies, careers, team] = await Promise.all([
     prisma.newsArticle.findMany({
-      where: { status: "PUBLISHED", publishedAt: { lt: tomorrow } },
+      where: {
+        status: "PUBLISHED",
+        publishedAt: { lt: endOfTodayUtc },
+        OR: [{ companyId: null }, { company: { status: "ACTIVE" } }],
+      },
       select: { slug: true, updatedAt: true },
     }),
     prisma.project.findMany({
-      where: { status: "PUBLISHED" },
+      where: { status: "PUBLISHED", company: { status: "ACTIVE" } },
       select: { slug: true, updatedAt: true, company: { select: { slug: true } } },
     }),
     prisma.company.findMany({
@@ -24,7 +28,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       select: { slug: true, updatedAt: true },
     }),
     prisma.career.findMany({
-      where: { status: "OPEN" },
+      where: {
+        status: "OPEN",
+        company: { status: "ACTIVE" },
+        OR: [{ applicationDeadline: null }, { applicationDeadline: { gte: endOfTodayUtc } }],
+      },
       select: { slug: true, updatedAt: true },
     }),
     prisma.teamMember.findMany({
