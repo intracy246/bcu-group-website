@@ -62,9 +62,7 @@ export default async function CareersPage() {
             </h1>
 
             <p>
-              Join a growing corporate ecosystem working across
-              technology, artificial intelligence, food systems,
-              infrastructure and sustainable enterprise.
+              Explore career opportunities published by BCU and the businesses featured in its portfolio, across technology, food services, operations and related fields.
             </p>
 
             <div className="careers-hero__actions">
@@ -91,7 +89,7 @@ export default async function CareersPage() {
             <strong>{openJobs.length}</strong>
 
             <span>
-              Open positions across the BCU Group portfolio
+              Published vacancies across BCU and its portfolio businesses
             </span>
 
             <div>
@@ -119,16 +117,11 @@ export default async function CareersPage() {
 
           <div className="careers-introduction__copy">
             <p>
-              BCU Group is building companies from the ground up.
-              That creates a unique environment for ambitious people
-              who want direct responsibility, practical experience
-              and measurable impact.
+              BCU works through programmes, projects and business initiatives. Opportunities published on this page identify the organisation or business seeking applicants and describe the role, requirements and application deadline.
             </p>
 
             <p>
-              Team members may work across products, industries and
-              strategic projects while developing capabilities that
-              extend beyond a single conventional role.
+              Depending on the position, successful applicants may work on defined operational responsibilities, products or projects within the recruiting organisation.
             </p>
 
             <p>
