@@ -170,11 +170,10 @@ export default function AboutPage() {
 
           <div className="about-structure__diagram">
             <div className="about-structure__parent">
-              <span>Holding Company</span>
+              <span>Incorporated entity · Company Limited by Guarantee</span>
               <strong>BCU GROUP</strong>
               <p>
-                Strategy · Governance · Investment · Partnerships · Shared
-                Services
+                Objects · Governance · Programmes · Partnerships · Coordination
               </p>
             </div>
 
@@ -187,7 +186,7 @@ export default function AboutPage() {
                 href="https://rfc-web-zeta.vercel.app/"
                 className="about-structure__company about-structure__company--rfc"
               >
-                <span>Food & Consumer Systems</span>
+                <span>Portfolio business · Food systems</span>
                 <strong>Ready Food Company</strong>
                 <p>
                   Food services, dairy, agriculture, cold chain, logistics and
@@ -199,7 +198,7 @@ export default function AboutPage() {
                 href="https://smartcycle360.com"
                 className="about-structure__company about-structure__company--smartcycle"
               >
-                <span>Technology & Digital Infrastructure</span>
+                <span>Portfolio business · Technology</span>
                 <strong>SmartCycle Technologies</strong>
                 <p>
                   Artificial intelligence, GovTech, enterprise systems and
@@ -207,6 +206,66 @@ export default function AboutPage() {
                 </p>
               </a>
             </div>
+          </div>
+        </div>
+      </section>
+
+
+      <section className="about-introduction section">
+        <div className="section-container about-introduction__grid">
+          <div className="section-heading">
+            <p className="section-kicker">Legal Identity</p>
+            <h2>Company Limited<br /><span>by Guarantee.</span></h2>
+          </div>
+          <div className="about-introduction__copy">
+            <p className="about-introduction__lead">
+              The company’s registered name is Beneficium Communis Universitas Limited.
+              Its Memorandum identifies it as a Company Limited by Guarantee and not
+              having share capital under the Companies Act, Cap. 212.
+            </p>
+            <p>
+              The Memorandum states that members’ liability is limited by guarantee
+              and sets a contribution undertaking of up to TZS 100,000 in the
+              circumstances described in that document. The Articles provide for
+              a Board of Directors of not fewer than three and not more than fifteen
+              members, annual general meetings, proper financial records and
+              independent audit.
+            </p>
+            <p>
+              The Articles also state that the company shall not distribute profits
+              and shall reinvest surplus funds into its programmes and initiatives.
+              This is the company’s constitutional position; it should not be
+              confused with a separate NGO registration or a tax-exempt status.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="about-focus section">
+        <div className="section-container about-focus__grid">
+          <div className="section-heading">
+            <p className="section-kicker">Memorandum of Association</p>
+            <h2>Our stated<br /><span>company objects.</span></h2>
+            <p>These areas summarise the ten objects set out in BCU’s Memorandum.</p>
+          </div>
+          <div className="about-focus__list">
+            {[
+              "Agricultural crop-production support, advisory services, logistics and inputs",
+              "Civil engineering and infrastructure, including roads, bridges and drainage",
+              "Passenger land transport using buses, vans and other vehicles",
+              "Restaurants, catering and mobile food-service units",
+              "Information technology, software development, ICT training and computer services",
+              "Ownership, leasing, management and investment in real estate",
+              "Human resources, recruitment, staffing, training and outsourcing",
+              "Educational support, learning materials and academic services",
+              "Health-related services, public-health awareness, wellness programmes and products",
+              "Social support, community initiatives and other general personal services"
+            ].map((object, index) => (
+              <div key={object} className="about-focus__item">
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <strong>{object}</strong>
+              </div>
+            ))}
           </div>
         </div>
       </section>
