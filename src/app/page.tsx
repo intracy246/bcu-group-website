@@ -59,7 +59,7 @@ export default function Home() {
           <div className="hero-content">
             <div className="eyebrow">
               <span className="eyebrow-line" />
-              African Corporate Group
+              Tanzanian Company Limited by Guarantee
             </div>
 
             <h1 className="hero-title">
@@ -68,9 +68,7 @@ export default function Home() {
             </h1>
 
             <p className="hero-description">
-              BCU Group builds and invests in companies that strengthen food
-              systems, accelerate digital transformation and create sustainable
-              opportunities for communities.
+              Beneficium Communis Universitas Limited is a Tanzanian Company Limited by Guarantee, established without share capital. Its Memorandum sets out objects across agriculture, infrastructure, transport, food services, technology, real estate, education, health-related services and community support.
             </p>
 
             <div className="hero-actions">
@@ -141,15 +139,11 @@ export default function Home() {
 
           <div className="vision-content">
             <p className="vision-lead">
-              Beneficium Communis Universitas exists to build institutions,
-              businesses and technologies capable of improving lives at scale.
+              Beneficium Communis Universitas Limited exists to pursue the objects set out in its Memorandum through programmes, projects, services and partnerships.
             </p>
 
             <p>
-              Through strategic subsidiaries and long-term investments, BCU
-              Group addresses critical African opportunities in technology,
-              food production, infrastructure, service delivery and sustainable
-              economic development.
+              BCU’s current public portfolio includes initiatives in food systems and digital technology. The legal ownership and corporate status of any separately registered venture should be understood from its own official registration records.
             </p>
 
             <Link href="/about" className="text-link">
