@@ -123,8 +123,7 @@ export default function ImpactPage() {
             </h1>
 
             <p>
-              BCU Group builds companies and projects designed to create
-              economic, technological and community value across Africa.
+              BCU undertakes and presents programmes, projects and business initiatives aligned with the objects in its Memorandum of Association.
             </p>
 
             <div className="impact-page-hero__actions">
@@ -194,11 +193,7 @@ export default function ImpactPage() {
             </p>
 
             <p>
-              Our impact strategy is embedded within the commercial and
-              operational design of each subsidiary. Ready Food Company focuses
-              on food access, agriculture, preservation and value chains.
-              SmartCycle Technologies focuses on digital transformation,
-              institutional intelligence and public service improvement.
+              BCU’s current portfolio highlights Ready Food Company in food systems and SmartCycle Technologies in digital technology. These are presented as portfolio ventures; the precise legal ownership or subsidiary relationship should be verified against current registration records.
             </p>
 
             <p>
