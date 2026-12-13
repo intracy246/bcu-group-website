@@ -38,10 +38,10 @@ const publicSettingsSchema = z.object({
     navigation: [],
   }),
   footer: z.object({
-    description: z.string().default("A diversified African corporate group investing in technology, food systems, innovation and sustainable community development."),
+    description: z.string().default("Beneficium Communis Universitas Limited is a Tanzanian Company Limited by Guarantee. Its work is guided by its constitutional objects and includes programmes, projects and partnerships across its stated areas of activity."),
     copyright: z.string().default("Beneficium Communis Universitas Limited. All rights reserved."),
   }).default({
-    description: "A diversified African corporate group investing in technology, food systems, innovation and sustainable community development.",
+    description: "Beneficium Communis Universitas Limited is a Tanzanian Company Limited by Guarantee. Its work is guided by its constitutional objects and includes programmes, projects and partnerships across its stated areas of activity.",
     copyright: "Beneficium Communis Universitas Limited. All rights reserved.",
   }),
   socialLinks: z.record(z.string(), z.string().url().or(z.literal(""))).default({}),
