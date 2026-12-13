@@ -49,7 +49,7 @@ export default function Footer({ settings }: { settings: PublicSiteSettings }) {
           </div>
 
           <div className="footer-column">
-            <h3>Our Companies</h3>
+            <h3>Portfolio Businesses</h3>
 
             <div className="footer-links">
               {companyLinks.map((link) =>
