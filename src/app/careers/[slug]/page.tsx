@@ -113,7 +113,7 @@ export default async function JobPage({
             <div>
               <span>Deadline</span>
               <strong>
-                {formatDate(job.applicationDeadline)}
+                {job.applicationDeadline ? formatDate(job.applicationDeadline) : "Not specified"}
               </strong>
             </div>
           </aside>
